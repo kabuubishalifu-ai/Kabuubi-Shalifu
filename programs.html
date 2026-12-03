@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Programs | KABUUBI SHALIFU'S IT Toolbox</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav>
+    <a class="logo" href="index.html">KABUUBI SHALIFU'S IT Toolbox</a>
+    <ul>
+      <li><a class="link" href="index.html">Overview</a></li>
+      <li><a class="link active" href="programs.html">Programs</a></li>
+      <li><a class="link" href="suggest.html">Suggest</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+  <section class="hero">
+    <h1>All programs by category</h1>
+    <p>Search by name or pick a category.</p>
+  </section>
+
+  <div class="tools">
+    <input type="text" id="search" placeholder="Search programs, e.g. Linux, Python, Git" aria-label="Search programs">
+  </div>
+  <div class="tools" role="group" aria-label="Categories">
+    <button class="chip on" data-cat="all">All</button>
+    <button class="chip" data-cat="dev">Development</button>
+    <button class="chip" data-cat="os">Operating systems</button>
+    <button class="chip" data-cat="data">Databases</button>
+    <button class="chip" data-cat="net">Network and security</button>
+    <button class="chip" data-cat="cloud">Cloud and DevOps</button>
+    <button class="chip" data-cat="office">Office and teamwork</button>
+    <button class="chip" data-cat="design">Design and media</button>
+  </div>
+
+  <div class="grid">
+    <section class="card category" data-cat="dev">
+      <h2>Development</h2>
+      <ul>
+        <li>Visual Studio Code <span>- code editor</span></li>
+        <li>IntelliJ IDEA <span>- Java IDE</span></li>
+        <li>PyCharm <span>- Python IDE</span></li>
+        <li>Visual Studio <span>- .NET IDE</span></li>
+        <li>Android Studio <span>- mobile apps</span></li>
+        <li>Xcode <span>- Apple apps</span></li>
+        <li>Git <span>- version control</span></li>
+        <li>GitHub / GitLab <span>- code hosting</span></li>
+        <li>Postman <span>- API testing</span></li>
+        <li>Node.js <span>- JavaScript runtime</span></li>
+        <li>Python <span>- programming language</span></li>
+      </ul>
+    </section>
+
+    <section class="card category" data-cat="os">
+      <h2>Operating systems</h2>
+      <ul>
+        <li>Windows <span>- desktop and server</span></li>
+        <li>macOS <span>- Apple computers</span></li>
+        <li>Ubuntu <span>- Linux, beginner friendly</span></li>
+        <li>Debian <span>- Linux, stable servers</span></li>
+        <li>Red Hat Enterprise Linux <span>- Linux for business</span></li>
+        <li>Android <span>- phones</span></li>
+        <li>iOS <span>- iPhones</span></li>
+      </ul>
+    </section>
+
+    <section class="card category" data-cat="data">
+      <h2>Databases</h2>
+      <ul>
+        <li>MySQL <span>- relational</span></li>
+        <li>PostgreSQL <span>- relational</span></li>
+        <li>Microsoft SQL Server <span>- relational</span></li>
+        <li>Oracle Database <span>- relational</span></li>
+        <li>SQLite <span>- small, file based</span></li>
+        <li>MongoDB <span>- document NoSQL</span></li>
+        <li>Redis <span>- fast key-value store</span></li>
+      </ul>
+    </section>
+
+    <section class="card category" data-cat="net">
+      <h2>Network and security</h2>
+      <ul>
+        <li>Wireshark <span>- packet analysis</span></li>
+        <li>Nmap <span>- network scanning</span></li>
+        <li>Zabbix <span>- monitoring</span></li>
+        <li>Nagios <span>- monitoring</span></li>
+        <li>pfSense <span>- firewall</span></li>
+        <li>Windows Defender <span>- antivirus</span></li>
+        <li>Bitwarden <span>- password manager</span></li>
+        <li>OpenVPN <span>- VPN</span></li>
+        <li>PuTTY / OpenSSH <span>- remote login</span></li>
+      </ul>
+    </section>
+
+    <section class="card category" data-cat="cloud">
+      <h2>Cloud and DevOps</h2>
+      <ul>
+        <li>Docker <span>- containers</span></li>
+        <li>Kubernetes <span>- container orchestration</span></li>
+        <li>VirtualBox <span>- virtual machines</span></li>
+        <li>VMware <span>- virtual machines</span></li>
+        <li>Jenkins <span>- build automation</span></li>
+        <li>GitHub Actions <span>- CI/CD</span></li>
+        <li>Terraform <span>- infrastructure as code</span></li>
+        <li>Ansible <span>- configuration automation</span></li>
+        <li>AWS, Azure, Google Cloud <span>- cloud platforms</span></li>
+      </ul>
+    </section>
+
+    <section class="card category" data-cat="office">
+      <h2>Office and teamwork</h2>
+      <ul>
+        <li>Microsoft Office <span>- Word, Excel, PowerPoint</span></li>
+        <li>Google Workspace <span>- Docs, Sheets, Slides</span></li>
+        <li>LibreOffice <span>- free office suite</span></li>
+        <li>Slack <span>- team chat</span></li>
+        <li>Microsoft Teams <span>- chat and meetings</span></li>
+        <li>Zoom <span>- video calls</span></li>
+        <li>Jira <span>- ticket and project tracking</span></li>
+        <li>Trello <span>- task boards</span></li>
+      </ul>
+    </section>
+
+    <section class="card category" data-cat="design">
+      <h2>Design and media</h2>
+      <ul>
+        <li>Adobe Photoshop <span>- image editing</span></li>
+        <li>GIMP <span>- free image editing</span></li>
+        <li>Figma <span>- interface design</span></li>
+        <li>Adobe Premiere Pro <span>- video editing</span></li>
+        <li>DaVinci Resolve <span>- video editing</span></li>
+        <li>Blender <span>- 3D and animation</span></li>
+        <li>AutoCAD <span>- technical drawing</span></li>
+      </ul>
+    </section>
+  </div>
+
+  <p id="empty">No programs match your search.</p>
+</main>
+<footer>&copy; 2026 KABUUBI SHALIFU'S | IT Toolbox</footer>
+<script src="script.js"></script>
+</body>
+</html>

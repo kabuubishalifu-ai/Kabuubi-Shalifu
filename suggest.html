@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Suggest | KABUUBI SHALIFU'S IT Toolbox</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav>
+    <a class="logo" href="index.html">KABUUBI SHALIFU'S IT Toolbox</a>
+    <ul>
+      <li><a class="link" href="index.html">Overview</a></li>
+      <li><a class="link" href="programs.html">Programs</a></li>
+      <li><a class="link active" href="suggest.html">Suggest</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+  <section class="hero">
+    <h1>Suggest a program</h1>
+    <p>Missing something? Tell us and we will add it to the list.</p>
+  </section>
+
+  <section class="card">
+    <form id="suggest-form" novalidate>
+      <label for="program">Program name</label>
+      <input type="text" id="program" name="program" placeholder="e.g. Notepad++">
+      <div class="error" id="program-error"></div>
+
+      <label for="category">Category</label>
+      <select id="category" name="category">
+        <option>Development</option>
+        <option>Operating systems</option>
+        <option>Databases</option>
+        <option>Network and security</option>
+        <option>Cloud and DevOps</option>
+        <option>Office and teamwork</option>
+        <option>Design and media</option>
+      </select>
+
+      <fieldset>
+        <legend>Cost</legend>
+        <label><input type="radio" name="cost" value="free" checked> Free</label>
+        <label><input type="radio" name="cost" value="paid"> Paid</label>
+        <label><input type="radio" name="cost" value="free and paid"> Both</label>
+      </fieldset>
+
+      <label for="email">Your email</label>
+      <input type="email" id="email" name="email" placeholder="you@example.com">
+      <div class="error" id="email-error"></div>
+
+      <label for="why">Why is it useful?</label>
+      <textarea id="why" name="why" rows="4"></textarea>
+
+      <p style="margin-top:18px"><button class="btn" type="submit">Send suggestion</button></p>
+    </form>
+    <div id="message-box" role="status"></div>
+  </section>
+</main>
+<footer>&copy; 2026 KABUUBI SHALIFU'S IT | Toolbox</footer>
+<script src="script.js"></script>
+</body>
+</html>
